@@ -1,0 +1,6 @@
+gradio
+gradio-client
+torch
+torchvision
+opencv-python
+numpy
